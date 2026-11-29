@@ -13,6 +13,9 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    env:
+      ProductClientId: ${{ secrets.PRODUCTCLIENTID }}
+      ProductClientSecret: ${{ secrets.PRODUCTCLIENTSECRET }}
     steps:
       - uses: actions/checkout@v4
 
