@@ -1,57 +1,33 @@
 name: Release Go Module
 
 on:
-  push:
-    tags:
-      - "v*"
+  workflow_dispatch:
+# on:
+#   push:
+#     tags:
+#       - "v*"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  release:
+  publish:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
         with:
-          fetch-depth: 0
+          go-version: "stable"
 
-      - name: Set up Go
-        uses: actions/setup-go@v5
-        with:
-          go-version: stable
-
-      - name: Tidy dependencies
-        run: go mod tidy
-
-      - name: Build check
-        run: go build ./...
-
-      - name: Run Example
+      - name: Verify module
         run: |
+          go mod tidy
+          git diff --exit-code go.mod go.sum   
+          go build ./...
           cd examples
-          go run .\Example_QuickStart.go
-          go run .\Example_BatchProcessing.go
-          go run .\Example_CloudStorageManagement.go
-          go run .\Example_ConvertExcel.go
-          go run .\Example_MergeExcelFiles.go
-          go run .\Example_SplitExcelFiles.go
-          go run .\Example_CreateReportFiles.go
-          go run .\Example_Management.go
-          go run .\Example_ExcelSplit.go
-          go run .\Example_TextProcessing.go
+          Get-ChildItem Example_*.go | ForEach-Object { Write-Host "== $($_.Name) =="; go run $_.Name }
 
-      - name: Trigger Go module proxy indexing
+      - name: Publish to proxy.golang.org
         run: |
-          MODULE=$(go list -m)
-          VERSION=${GITHUB_REF#refs/tags/}
-          curl -sSf "https://proxy.golang.org/${MODULE}/@v/${VERSION}.info"
-
-      - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2
-        with:
-          generate_release_notes: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GOPROXY=proxy.golang.org go list -m ${{ github.repository }}@${{ github.ref_name }}
