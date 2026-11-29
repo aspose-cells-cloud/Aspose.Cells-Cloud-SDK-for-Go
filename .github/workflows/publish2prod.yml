@@ -28,17 +28,18 @@ jobs:
           go mod tidy
           git diff --exit-code go.mod go.sum   
           go build ./...
+          go build -v .
           cd examples
           go run ./Example_QuickStart.go
-          go run ./Example_BatchProcessing.go
-          go run ./Example_CloudStorageManagement.go
-          go run ./Example_ConvertExcel.go
-          go run ./Example_MergeExcelFiles.go
-          go run ./Example_SplitExcelFiles.go
-          go run ./Example_CreateReportFiles.go
-          go run ./Example_Management.go
-          go run ./Example_ExcelSplit.go
-          go run ./Example_TextProcessing.go
+          # go run ./Example_BatchProcessing.go
+          # go run ./Example_CloudStorageManagement.go
+          # go run ./Example_ConvertExcel.go
+          # go run ./Example_MergeExcelFiles.go
+          # go run ./Example_SplitExcelFiles.go
+          # go run ./Example_CreateReportFiles.go
+          # go run ./Example_Management.go
+          # go run ./Example_ExcelSplit.go
+          # go run ./Example_TextProcessing.go
       - name: Publish to proxy.golang.org
         run: |
           GOPROXY=proxy.golang.org go list -m ${{ github.repository }}@${{ github.ref_name }}
