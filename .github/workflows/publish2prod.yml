@@ -42,4 +42,4 @@ jobs:
           # go run ./Example_TextProcessing.go
       - name: Publish to proxy.golang.org
         run: |
-          GOPROXY=proxy.golang.org go list -m ${{ github.repository }}@${{ github.ref_name }}
+          GOPROXY=proxy.golang.org go list -m github.com/aspose-cells-cloud/aspose-cells-cloud-go@${GITHUB_REF_NAME}
