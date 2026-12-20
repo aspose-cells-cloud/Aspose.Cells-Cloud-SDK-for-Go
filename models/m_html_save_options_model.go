@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// MHtmlSaveOptions
+// MHtmlSaveOptions Represents options of saving .mhtml file.
 type MHtmlSaveOptions struct {
 	SaveOptions
 	ExportPageHeaders               *bool                `json:"ExportPageHeaders,omitempty" xml:"ExportPageHeaders"`

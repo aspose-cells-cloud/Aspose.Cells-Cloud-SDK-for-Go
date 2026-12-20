@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// AggregateResultByColorResponse
+// AggregateResultByColorResponse Represents the response containing aggregate results grouped and summarized by cell color.
 type AggregateResultByColorResponse struct {
 	CellsCloudResponse
 	AggregateResults []AggregateResultByColor `json:"AggregateResults,omitempty" xml:"AggregateResults"`

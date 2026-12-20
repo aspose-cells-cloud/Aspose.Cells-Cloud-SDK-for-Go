@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// TextItem
+// TextItem Represents a text item found during a text search operation, including its location and content.
 type TextItem struct {
 	Filename  string `json:"Filename,omitempty" xml:"Filename"`
 	Worksheet string `json:"Worksheet,omitempty" xml:"Worksheet"`

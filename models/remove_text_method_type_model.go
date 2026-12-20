@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// RemoveTextMethodType
+// RemoveTextMethodType Specifies the method used to remove text from cell values.
 type RemoveTextMethodType string

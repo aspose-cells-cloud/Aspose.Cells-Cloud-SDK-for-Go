@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// XlsSaveOptions
+// XlsSaveOptions  Represents the options of saving .xls file.
 type XlsSaveOptions struct {
 	SaveOptions
 	MatchColor       *bool `json:"MatchColor,omitempty" xml:"MatchColor"`

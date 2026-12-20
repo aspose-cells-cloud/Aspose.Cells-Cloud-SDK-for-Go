@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// RenderingWatermark
+// RenderingWatermark Watermark for rendering.
 type RenderingWatermark struct {
 	Rotation           *float64       `json:"Rotation,omitempty" xml:"Rotation"`
 	ScaleToPagePercent *int32         `json:"ScaleToPagePercent,omitempty" xml:"ScaleToPagePercent"`

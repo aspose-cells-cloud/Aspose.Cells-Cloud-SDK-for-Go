@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// GoogleDriveStorageFile
+// GoogleDriveStorageFile Google Drive file or folder information
 type GoogleDriveStorageFile struct {
 	StorageFile
 	MimeType string `json:"MimeType,omitempty" xml:"MimeType"`

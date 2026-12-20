@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// AggregateResultByColor
+// AggregateResultByColor Represents the result of an aggregate operation grouped by cell background or font color.
 type AggregateResultByColor struct {
 	AggregateOperation string   `json:"AggregateOperation,omitempty" xml:"AggregateOperation"`
 	ColorName          string   `json:"ColorName,omitempty" xml:"ColorName"`

@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// CellsCloudFileInfo
+// CellsCloudFileInfo Cells Cloud File information description.
 type CellsCloudFileInfo struct {
 	Name    string `json:"Name,omitempty" xml:"Name"`
 	Size    *int64 `json:"Size,omitempty" xml:"Size"`

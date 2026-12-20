@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// BrokenLinksResponse
+// BrokenLinksResponse Represents the response containing a list of broken external links found in a workbook.
 type BrokenLinksResponse struct {
 	CellsCloudResponse
 	BrokenLinks []BrokenLink `json:"BrokenLinks,omitempty" xml:"BrokenLinks"`

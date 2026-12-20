@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// CellsCloudPublicKey
+// CellsCloudPublicKey Represents an RSA public key used for encryption in Cells Cloud operations.
 type CellsCloudPublicKey struct {
 	Exponent string `json:"Exponent,omitempty" xml:"Exponent"`
 	Modulus  string `json:"Modulus,omitempty" xml:"Modulus"`

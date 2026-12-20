@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// OdsSaveOptions
+// OdsSaveOptions Represents options of saving .ods file.
 type OdsSaveOptions struct {
 	SaveOptions
 	GeneratorType     string `json:"GeneratorType,omitempty" xml:"GeneratorType"`

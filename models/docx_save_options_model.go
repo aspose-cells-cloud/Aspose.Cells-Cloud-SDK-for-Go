@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// DocxSaveOptions
+// DocxSaveOptions Represents options of saving .docx file.
 type DocxSaveOptions struct {
 	PaginatedSaveOptions
 	SaveFormat                string `json:"SaveFormat,omitempty" xml:"SaveFormat"`

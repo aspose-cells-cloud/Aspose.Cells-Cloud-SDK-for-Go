@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// FileVersion
+// FileVersion File Version
 type FileVersion struct {
 	StorageFile
 	VersionId string `json:"VersionId,omitempty" xml:"VersionId"`

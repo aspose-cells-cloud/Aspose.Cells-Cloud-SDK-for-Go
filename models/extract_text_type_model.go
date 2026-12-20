@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// ExtractTextType
+// ExtractTextType Specifies the method used to extract text from a cell value.
 type ExtractTextType string

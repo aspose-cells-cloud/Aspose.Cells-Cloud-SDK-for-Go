@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// JsonSaveOptions
+// JsonSaveOptions Represents options of saving .json file.
 type JsonSaveOptions struct {
 	SaveOptions
 	ExportArea     *CellArea `json:"ExportArea,omitempty" xml:"ExportArea"`

@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// HtmlSaveOptions
+// HtmlSaveOptions Represents options of saving .html file.
 type HtmlSaveOptions struct {
 	SaveOptions
 	ExportPageHeaders               *bool                `json:"ExportPageHeaders,omitempty" xml:"ExportPageHeaders"`

@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// XpsSaveOptions
+// XpsSaveOptions  Represents the options of saving .xps file.
 type XpsSaveOptions struct {
 	PaginatedSaveOptions
 	SaveFormat                string `json:"SaveFormat,omitempty" xml:"SaveFormat"`

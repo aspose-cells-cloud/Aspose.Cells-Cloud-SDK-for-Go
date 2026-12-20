@@ -27,6 +27,6 @@ package models
 
 import ()
 
-// ObjectExistsExtensions
+// ObjectExistsExtensions File information extensions.
 type ObjectExistsExtensions interface {
 }

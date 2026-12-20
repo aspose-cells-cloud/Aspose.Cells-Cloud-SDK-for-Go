@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// RenderingFont
+// RenderingFont Font for rendering.
 type RenderingFont struct {
 	Name   string   `json:"Name,omitempty" xml:"Name"`
 	Size   *float64 `json:"Size,omitempty" xml:"Size"`

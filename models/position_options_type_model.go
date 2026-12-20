@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// PositionOptionsType
+// PositionOptionsType Specifies the position option for inserting or removing text relative to the existing content.
 type PositionOptionsType string

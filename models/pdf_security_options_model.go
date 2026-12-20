@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// PdfSecurityOptions
+// PdfSecurityOptions Options for encrypting and access permissions for a PDF document.            PDF/A does not allow security setting.
 type PdfSecurityOptions struct {
 	AnnotationsPermission      *bool  `json:"AnnotationsPermission,omitempty" xml:"AnnotationsPermission"`
 	AssembleDocumentPermission *bool  `json:"AssembleDocumentPermission,omitempty" xml:"AssembleDocumentPermission"`

@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// Color
+// Color Color.
 type Color struct {
 	A *int32 `json:"A,omitempty" xml:"A"`
 	R *int32 `json:"R,omitempty" xml:"R"`

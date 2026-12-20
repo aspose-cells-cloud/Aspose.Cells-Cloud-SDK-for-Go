@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// SplitType
+// SplitType Specifies the direction in which text is split into separate cells.
 type SplitType string

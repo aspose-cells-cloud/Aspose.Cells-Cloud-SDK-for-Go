@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// CellsCloudResponse
+// CellsCloudResponse Represents the CellsCloud Response.
 type CellsCloudResponse struct {
 	Code   *int32 `json:"Code,omitempty" xml:"Code"`
 	Status string `json:"Status,omitempty" xml:"Status"`

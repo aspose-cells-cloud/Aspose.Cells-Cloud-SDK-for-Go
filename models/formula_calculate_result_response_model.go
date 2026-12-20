@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// FormulaCalculateResultResponse
+// FormulaCalculateResultResponse Represents the response containing the calculated result of a formula in a specified worksheet.
 type FormulaCalculateResultResponse struct {
 	CellsCloudResponse
 	Worksheet string                 `json:"Worksheet,omitempty" xml:"Worksheet"`

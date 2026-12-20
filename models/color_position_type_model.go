@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// ColorPositionType
+// ColorPositionType Specifies whether the color applies to the font or the background of a cell.
 type ColorPositionType string

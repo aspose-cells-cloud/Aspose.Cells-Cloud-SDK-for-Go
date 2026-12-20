@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// SaveOptionsData
+// SaveOptionsData Represents the data for a save operation, including the save options, target filename, and storage.
 type SaveOptionsData struct {
 	SaveOptions *SaveOptions `json:"SaveOptions,omitempty" xml:"SaveOptions"`
 	Filename    string       `json:"Filename,omitempty" xml:"Filename"`

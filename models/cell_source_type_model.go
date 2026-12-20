@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// CellSourceType
+// CellSourceType Specifies the source type of cell formatting or data.
 type CellSourceType string

@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// DbfSaveOptions
+// DbfSaveOptions Represents the options of saving dbf file.
 type DbfSaveOptions struct {
 	SaveOptions
 	ExportAsString *bool `json:"ExportAsString,omitempty" xml:"ExportAsString"`

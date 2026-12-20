@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// Range
+// Range Encapsulates the object that represents a range of cells within a spreadsheet.
 type Range struct {
 	ColumnCount *int32   `json:"ColumnCount,omitempty" xml:"ColumnCount"`
 	ColumnWidth *float64 `json:"ColumnWidth,omitempty" xml:"ColumnWidth"`

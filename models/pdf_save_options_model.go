@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// PdfSaveOptions
+// PdfSaveOptions Represents options of saving pdf file.
 type PdfSaveOptions struct {
 	SaveOptions
 	DisplayDocTitle         *bool               `json:"DisplayDocTitle,omitempty" xml:"DisplayDocTitle"`

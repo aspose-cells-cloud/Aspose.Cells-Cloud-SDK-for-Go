@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// XmlSaveOptions
+// XmlSaveOptions Represents the options of saving an XML file.
 type XmlSaveOptions struct {
 	SaveOptions
 	SheetIndexes           []interface{} `json:"SheetIndexes,omitempty" xml:"SheetIndexes"`

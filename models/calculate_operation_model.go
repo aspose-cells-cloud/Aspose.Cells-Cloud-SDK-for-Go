@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// CalculateOperation
+// CalculateOperation Specifies the arithmetic operation to apply during a calculation.
 type CalculateOperation string

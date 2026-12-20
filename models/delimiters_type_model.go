@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// DelimitersType
+// DelimitersType Specifies the delimiter character used to split text.
 type DelimitersType string

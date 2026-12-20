@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// SearchResponse
+// SearchResponse Represents the response containing the results of a text search operation across a workbook.
 type SearchResponse struct {
 	CellsCloudResponse
 	TextItems []TextItem `json:"TextItems,omitempty" xml:"TextItems"`

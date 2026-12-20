@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// PclSaveOptions
+// PclSaveOptions Represents the options of saving a PCL (Printer Command Language) file.
 type PclSaveOptions struct {
 	SaveOptions
 	FontFullName string `json:"fontFullName,omitempty" xml:"fontFullName"`

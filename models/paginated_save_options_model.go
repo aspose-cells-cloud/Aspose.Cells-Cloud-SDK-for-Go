@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// PaginatedSaveOptions
+// PaginatedSaveOptions Represents the options for pagination.
 type PaginatedSaveOptions struct {
 	SaveOptions
 	DefaultFont                       string `json:"DefaultFont,omitempty" xml:"DefaultFont"`

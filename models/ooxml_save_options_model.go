@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// OoxmlSaveOptions
+// OoxmlSaveOptions Represents options of saving ooxml file.
 type OoxmlSaveOptions struct {
 	SaveOptions
 	ExportCellName        *bool  `json:"ExportCellName,omitempty" xml:"ExportCellName"`

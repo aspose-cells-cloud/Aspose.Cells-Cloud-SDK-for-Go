@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// MarkdownSaveOptions
+// MarkdownSaveOptions Represents options of saving .md file.
 type MarkdownSaveOptions struct {
 	SaveOptions
 	Encoding       string `json:"Encoding,omitempty" xml:"Encoding"`

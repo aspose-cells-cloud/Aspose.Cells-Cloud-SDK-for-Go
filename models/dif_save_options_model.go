@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// DifSaveOptions
+// DifSaveOptions Represents the options of saving dif file.
 type DifSaveOptions struct {
 	SaveOptions
 }

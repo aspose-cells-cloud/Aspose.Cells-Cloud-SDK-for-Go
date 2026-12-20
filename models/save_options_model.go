@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// SaveOptions
+// SaveOptions Represents all save options
 type SaveOptions struct {
 	SaveFormat                string `json:"SaveFormat,omitempty" xml:"SaveFormat"`
 	CachedFileFolder          string `json:"CachedFileFolder,omitempty" xml:"CachedFileFolder"`

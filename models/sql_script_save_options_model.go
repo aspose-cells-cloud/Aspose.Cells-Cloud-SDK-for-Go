@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// SqlScriptSaveOptions
+// SqlScriptSaveOptions Represents the options of saving .sql file.
 type SqlScriptSaveOptions struct {
 	SaveOptions
 	CheckIfTableExists        *bool     `json:"CheckIfTableExists,omitempty" xml:"CheckIfTableExists"`

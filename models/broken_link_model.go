@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// BrokenLink
+// BrokenLink Represents a broken hyperlink found within a spreadsheet, including its location and target address.
 type BrokenLink struct {
 	Filename    string `json:"Filename,omitempty" xml:"Filename"`
 	Worksheet   string `json:"Worksheet,omitempty" xml:"Worksheet"`

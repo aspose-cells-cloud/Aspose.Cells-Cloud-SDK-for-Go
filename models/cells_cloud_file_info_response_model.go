@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// CellsCloudFileInfoResponse
+// CellsCloudFileInfoResponse Represents the CellsCloudFileInfo Response.
 type CellsCloudFileInfoResponse struct {
 	CellsCloudResponse
 	FileInfo *CellsCloudFileInfo `json:"FileInfo,omitempty" xml:"FileInfo"`

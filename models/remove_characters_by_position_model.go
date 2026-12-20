@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// RemoveCharactersByPosition
+// RemoveCharactersByPosition Specifies which characters to remove based on their position within the text.
 type RemoveCharactersByPosition struct {
 	TheFirstNCharacters     *int32 `json:"TheFirstNCharacters,omitempty" xml:"TheFirstNCharacters"`
 	TheLastNCharacters      *int32 `json:"TheLastNCharacters,omitempty" xml:"TheLastNCharacters"`

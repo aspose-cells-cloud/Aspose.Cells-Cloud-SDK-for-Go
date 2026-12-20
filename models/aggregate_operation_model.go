@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// AggregateOperation
+// AggregateOperation Specifies the type of aggregate operation to perform on a set of values.
 type AggregateOperation string

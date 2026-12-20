@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// SpreadsheetML2003SaveOptions
+// SpreadsheetML2003SaveOptions Represents the options of saving .xml file.
 type SpreadsheetML2003SaveOptions struct {
 	SaveOptions
 	ExportColumnIndexOfCell *bool `json:"ExportColumnIndexOfCell,omitempty" xml:"ExportColumnIndexOfCell"`

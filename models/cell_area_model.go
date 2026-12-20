@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// CellArea
+// CellArea Represent an area of cells.
 type CellArea struct {
 	EndColumn   *int32 `json:"EndColumn,omitempty" xml:"EndColumn"`
 	EndRow      *int32 `json:"EndRow,omitempty" xml:"EndRow"`

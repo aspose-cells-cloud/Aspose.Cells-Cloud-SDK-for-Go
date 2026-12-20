@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// ImageOrPrintOptions
+// ImageOrPrintOptions Allows to specify options when rendering worksheet to images, printing worksheet or rendering chart to image.
 type ImageOrPrintOptions struct {
 	TextCrossType                     string `json:"TextCrossType,omitempty" xml:"TextCrossType"`
 	GridlineType                      string `json:"GridlineType,omitempty" xml:"GridlineType"`

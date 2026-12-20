@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// WordCaseType
+// WordCaseType  Defines the types of word case transformations.
 type WordCaseType string

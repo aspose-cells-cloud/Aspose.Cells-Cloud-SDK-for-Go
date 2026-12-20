@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// ConvertTextType
+// ConvertTextType Specifies the type of text conversion to apply.
 type ConvertTextType string

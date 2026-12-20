@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// SvgSaveOptions
+// SvgSaveOptions Represents the options of saving .svg file.
 type SvgSaveOptions struct {
 	SaveOptions
 	SheetIndex            *int32 `json:"SheetIndex,omitempty" xml:"SheetIndex"`

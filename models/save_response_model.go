@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// SaveResponse
+// SaveResponse Represents the Save Response.
 type SaveResponse struct {
 	CellsCloudResponse
 	SaveResult *SaveResult `json:"SaveResult,omitempty" xml:"SaveResult"`

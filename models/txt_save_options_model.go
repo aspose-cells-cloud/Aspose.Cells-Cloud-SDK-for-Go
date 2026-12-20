@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// TxtSaveOptions
+// TxtSaveOptions Represents the options of saving .txt file.
 type TxtSaveOptions struct {
 	SaveOptions
 	QuoteType       string `json:"QuoteType,omitempty" xml:"QuoteType"`

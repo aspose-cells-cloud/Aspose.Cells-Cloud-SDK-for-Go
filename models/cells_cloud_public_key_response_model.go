@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// CellsCloudPublicKeyResponse
+// CellsCloudPublicKeyResponse Represents the response containing the CellsCloud public key used for encryption operations.
 type CellsCloudPublicKeyResponse struct {
 	CellsCloudResponse
 	CellsCloudPublicKey *CellsCloudPublicKey `json:"CellsCloudPublicKey,omitempty" xml:"CellsCloudPublicKey"`

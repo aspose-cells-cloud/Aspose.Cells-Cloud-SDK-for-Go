@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// SaveResult
+// SaveResult Represents save result.
 type SaveResult struct {
 	Documents []CellsCloudFileInfo `json:"Documents,omitempty" xml:"Documents"`
 }

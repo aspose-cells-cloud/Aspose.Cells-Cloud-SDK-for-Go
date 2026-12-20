@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// ImageSaveOptions
+// ImageSaveOptions Represents options of saving image file.
 type ImageSaveOptions struct {
 	SaveOptions
 	ChartImageType        string `json:"ChartImageType,omitempty" xml:"ChartImageType"`

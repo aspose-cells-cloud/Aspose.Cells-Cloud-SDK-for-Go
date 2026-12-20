@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// PptxSaveOptions
+// PptxSaveOptions Represents the options of saving pptx file.
 type PptxSaveOptions struct {
 	PaginatedSaveOptions
 	IgnoreHiddenRows          *bool  `json:"IgnoreHiddenRows,omitempty" xml:"IgnoreHiddenRows"`

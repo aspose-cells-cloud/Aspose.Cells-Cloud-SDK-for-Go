@@ -27,7 +27,7 @@ package models
 
 import ()
 
-// XlsbSaveOptions
+// XlsbSaveOptions  Represents the options of saving .xlsb file.
 type XlsbSaveOptions struct {
 	SaveOptions
 	ExportAllColumnIndexes *bool  `json:"ExportAllColumnIndexes,omitempty" xml:"ExportAllColumnIndexes"`

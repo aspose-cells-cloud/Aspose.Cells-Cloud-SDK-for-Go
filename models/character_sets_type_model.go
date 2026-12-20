@@ -27,5 +27,5 @@ package models
 
 import ()
 
-// CharacterSetsType
+// CharacterSetsType Defines predefined character set categories for text removal operations. Used with RemoveTextMethodType.CharacterSet to specify which types of characters to remove.
 type CharacterSetsType string

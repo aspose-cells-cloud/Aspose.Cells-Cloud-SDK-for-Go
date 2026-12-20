@@ -27,6 +27,6 @@ package models
 
 import ()
 
-// SpreadsheetTemplate
+// SpreadsheetTemplate Provides predefined spreadsheet template file names for common use cases.
 type SpreadsheetTemplate struct {
 }
