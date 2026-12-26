@@ -26,8 +26,8 @@
 package reporting
 
 import (
-	"asposecellscloud/internal/sdkutil"
-	"asposecellscloud/requests"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/internal/sdkutil"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/requests"
 )
 
 // Option configures a high-level report/analysis operation.

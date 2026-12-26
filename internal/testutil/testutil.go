@@ -36,7 +36,7 @@ import (
 	"strings"
 	"testing"
 
-	"asposecellscloud"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
 )
 
 // RequestCapture records the API request the SDK sent to the test server.

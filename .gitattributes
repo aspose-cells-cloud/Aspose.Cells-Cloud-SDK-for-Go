@@ -1,0 +1,3 @@
+# Exclude integration tests and fixtures from source archives
+integrationtests/ export-ignore
+testdata/ export-ignore

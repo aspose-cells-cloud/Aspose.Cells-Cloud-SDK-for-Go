@@ -9,9 +9,9 @@ import (
 	"io"
 	"os"
 
-	"asposecellscloud"
-	"asposecellscloud/dataprocessing"
-	"asposecellscloud/datasource"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/dataprocessing"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/datasource"
 )
 
 func main() {

@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"os"
 
-	"asposecellscloud"
-	"asposecellscloud/requests"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/requests"
 )
 
 func main() {

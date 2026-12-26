@@ -29,7 +29,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"asposecellscloud/models"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/models"
 )
 
 // CheckResponseStatus verifies that an HTTP response is successful (2xx).

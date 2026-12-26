@@ -7,11 +7,11 @@ import (
 	"fmt"
 	"os"
 
-	"asposecellscloud"
-	"asposecellscloud/converter"
-	"asposecellscloud/datasource"
-	"asposecellscloud/models"
-	"asposecellscloud/requests"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/converter"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/datasource"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/models"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/requests"
 )
 
 const remoteFolder = "GoSDK"

@@ -5,7 +5,7 @@ import (
 	"net/url"
 	"path/filepath"
 
-	"asposecellscloud/models"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/models"
 )
 
 type PostProtectRequest struct {

@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"os"
 
-	"asposecellscloud"
-	"asposecellscloud/converter"
-	"asposecellscloud/datasource"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/converter"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/datasource"
 )
 
 func main() {

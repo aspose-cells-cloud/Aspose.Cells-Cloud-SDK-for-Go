@@ -7,10 +7,10 @@ import (
 	"fmt"
 	"os"
 
-	"asposecellscloud"
-	"asposecellscloud/datasource"
-	"asposecellscloud/editor"
-	"asposecellscloud/requests"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/datasource"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/editor"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/requests"
 )
 
 func main() {

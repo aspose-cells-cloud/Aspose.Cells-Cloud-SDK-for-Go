@@ -31,9 +31,9 @@ package sdkutil
 import (
 	"context"
 
-	"asposecellscloud"
-	"asposecellscloud/datasource"
-	"asposecellscloud/requests"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/datasource"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/requests"
 )
 
 // DoChecked executes a single request and verifies its HTTP status code,

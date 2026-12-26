@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"net/url"
 
-	"asposecellscloud/models"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/models"
 )
 
 type PostDataDeduplicationRequest struct {

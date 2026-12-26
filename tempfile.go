@@ -31,7 +31,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"asposecellscloud/requests"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/requests"
 )
 
 // tempFileSeq is a monotonic counter that guarantees uniqueness of temp file

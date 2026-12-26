@@ -28,10 +28,10 @@ package converter
 import (
 	"encoding/json"
 
-	"asposecellscloud"
-	"asposecellscloud/internal/sdkutil"
-	"asposecellscloud/models"
-	"asposecellscloud/requests"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/internal/sdkutil"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/models"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/requests"
 )
 
 // Option configures a high-level convert/export operation.

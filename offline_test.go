@@ -28,8 +28,8 @@ package asposecellscloud_test
 import (
 	"testing"
 
-	"asposecellscloud"
-	"asposecellscloud/requests"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/requests"
 )
 
 // intPtr is a small local helper for optional integer parameters, which the

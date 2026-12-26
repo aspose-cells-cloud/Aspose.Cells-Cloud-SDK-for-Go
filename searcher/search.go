@@ -45,10 +45,10 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"asposecellscloud"
-	"asposecellscloud/datasource"
-	"asposecellscloud/internal/sdkutil"
-	"asposecellscloud/requests"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/datasource"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/internal/sdkutil"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/requests"
 )
 
 // TextItem is a single text match returned by the search/content endpoints.

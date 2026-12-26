@@ -41,10 +41,10 @@ import (
 	"context"
 	"fmt"
 
-	"asposecellscloud"
-	"asposecellscloud/datasource"
-	"asposecellscloud/internal/sdkutil"
-	"asposecellscloud/requests"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/datasource"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/internal/sdkutil"
+	"github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26/requests"
 )
 
 // ReportAnalysis performs an AI report analysis on a spreadsheet and returns
